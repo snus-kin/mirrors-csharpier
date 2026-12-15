@@ -2,13 +2,13 @@
 
 > **Note:** this hook requires `additional_dependencies` which pre-commit does not support for dotnet — use [prek](https://github.com/j178/prek) instead.
 
-Current version: **1.4.2**
+Current version: **1.4.3**
 
 ## Usage
 
 ```yaml
   - repo: https://github.com/snus-kin/mirrors-csharpier
-    rev: v1.4.2
+    rev: v1.4.3
     hooks:
       - id: csharpier
         name: CSharpier
